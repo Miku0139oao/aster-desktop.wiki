@@ -1,5 +1,7 @@
 # 🏗️ 系統架構與技術棧 (Architecture & Tech Stack)
 
+> 🌐 **語言切換 / Language**：**🇹🇼 繁體中文** ｜ [[🇨🇳 简体中文|Architecture-and-Tech-Stack-zh-CN]] ｜ [[🇺🇸 English|Architecture-and-Tech-Stack-en]]
+
 ## 1. 雙層核心架構
 
 **Aster Desktop** 採用前後端分離的桌面雙層架構：

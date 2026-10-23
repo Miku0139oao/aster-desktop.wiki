@@ -1,6 +1,6 @@
 # 🚀 快速開始與安裝指南 (Installation & Quickstart)
 
-> 💡 您也可以在 [**互動式網頁版 Wiki**](https://miku0139oao.github.io/aster-desktop/) 中使用互動檢核表與平台切換器查看本指南。
+> 🌐 **語言切換 / Language**：**🇹🇼 繁體中文** ｜ [[🇨🇳 简体中文|Installation-and-Quickstart-zh-CN]] ｜ [[🇺🇸 English|Installation-and-Quickstart-en]]
 
 ## 1. 下載與安裝
 

@@ -1,5 +1,7 @@
 # 🛠️ 開發與建置指南 (Developer & Build Guide)
 
+> 🌐 **語言切換 / Language**：**🇹🇼 繁體中文** ｜ [[🇨🇳 简体中文|Developer-Guide-zh-CN]] ｜ [[🇺🇸 English|Developer-Guide-en]]
+
 ## 1. 開發環境需求
 
 開始建置前，請確認環境符合 `toolchain.json` 與專案要求：

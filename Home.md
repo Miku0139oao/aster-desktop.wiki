@@ -1,6 +1,7 @@
 # 📦 Aster Desktop 官方專案 Wiki
 
-> 🌐 **互動式線上版 Wiki (GitHub Pages)**：[**點此開啟 Aster Desktop 互動式視覺化知識庫 (https://miku0139oao.github.io/aster-desktop/)**](https://miku0139oao.github.io/aster-desktop/)
+> 🌐 **語言切換 / Language**：**🇹🇼 繁體中文** ｜ [[🇨🇳 简体中文|Home-zh-CN]] ｜ [[🇺🇸 English|Home-en]]
+> 🖥️ **互動式網頁版 Wiki (GitHub Pages)**：[點此開啟 Aster Desktop 互動式知識庫](https://miku0139oao.github.io/aster-desktop/)
 
 歡迎來到 **Aster Desktop** (`Miku0139oao/aster-desktop`) 官方專案 Wiki！
 **Aster Desktop** 是一款基於 **Material 3** 設計語言打造的跨平台桌面代理客戶端，底層由 `aster-core` 與 Go 語言編寫的 `aster-bridge` 提供核心代理能力，前端使用 Flutter 構建現代化桌面介面，全面支援 **Windows、macOS 與 Linux**。
@@ -20,7 +21,7 @@
 
 ---
 
-## 🧭 Wiki 快速導覽
+## 🧭 Wiki 快速導覽（繁體中文）
 
 1. [[🚀 快速開始與安裝指南|Installation-and-Quickstart]]
 2. [[🏗️ 系統架構與技術棧解析|Architecture-and-Tech-Stack]]
